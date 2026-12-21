@@ -1,0 +1,4 @@
+﻿file;size;runs;median_frames;median_tcp_bytes;median_duration_ms;median_of_median_gaps_ms
+original;3596;30;5.0;3872.0;2.026089;0.358927
+control;3255;30;5.0;3536.0;2.04084;0.350923
+stego;3417;30;5.0;3696.0;2.005184;0.357494
